@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dev.db
+.env
+.venv/
+data/assistments/
+*.csv

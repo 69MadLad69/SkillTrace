@@ -1,0 +1,10 @@
+{
+  "source": "data\\assistments\\2012-2013-data-with-predictions-4-final.csv",
+  "raw_rows": 6123270,
+  "rows_without_skill": 3411457,
+  "rows_with_skill": 2711813,
+  "non_binary_correct": 211,
+  "students": 29018,
+  "skills": 265,
+  "problems": 53091
+}
